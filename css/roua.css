@@ -50,3 +50,18 @@
 .modal-content {
   background-color: #fbf5e9;   /* crème */
 }
+
+/* Photo de la page À propos */
+.photo-boutique {
+  width: 100%;                 /* prend toute la largeur de la colonne */
+  height: 320px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* Les 3 valeurs (cards de la page À propos) */
+.valeur {
+  background-color: #e9c98f;   /* doré */
+  text-align: center;
+  margin-bottom: 20px;
+}
