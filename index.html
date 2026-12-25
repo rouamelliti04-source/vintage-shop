@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil - Online Vintage Clothes Shop</title>
+
+  <!-- 1. Bootstrap 4, puis 2. notre CSS commun, puis 3. le CSS de mes pages -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/roua.css">
+</head>
+<body>
+
+  <!-- En-tête : nom de la boutique + menu -->
+  <header class="entete">
+    <p class="logo">Online Vintage Clothes Shop</p>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="femme.html">Femme</a></li>
+        <li><a href="homme.html">Homme</a></li>
+        <li><a href="accessoires.html">Accessoires</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page Accueil -->
+  <main class="container">
+
+    <!-- Jumbotron : grand bloc de bienvenue -->
+    <div class="jumbotron accueil">
+      <h1>Bienvenue dans notre boutique vintage</h1>
+      <p>Des vêtements d'hier pour le style d'aujourd'hui.</p>
+      <a href="femme.html" class="btn btn-dark">Collection femme</a>
+      <a href="homme.html" class="btn btn-outline-dark">Collection homme</a>
+    </div>
+
+    <!-- Carrousel : 3 images qui défilent -->
+    <div id="monCarrousel" class="carousel slide" data-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/slide1.jpg" class="d-block w-100" alt="Vêtements vintage sur un portant">
+        </div>
+        <div class="carousel-item">
+          <img src="images/slide2.jpg" class="d-block w-100" alt="Robes vintage">
+        </div>
+        <div class="carousel-item">
+          <img src="images/slide3.jpg" class="d-block w-100" alt="Accessoires vintage">
+        </div>
+      </div>
+
+      <!-- Flèches précédent et suivant -->
+      <a class="carousel-control-prev" href="#monCarrousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="sr-only">Précédent</span>
+      </a>
+      <a class="carousel-control-next" href="#monCarrousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="sr-only">Suivant</span>
+      </a>
+    </div>
+
+    <!-- Cards : 3 nouveautés -->
+    <h2 class="titre-section">Nos nouveautés</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/nouveau1.jpg" class="card-img-top" alt="Robe à fleurs">
+          <div class="card-body">
+            <h3 class="card-title">Robe à fleurs</h3>
+            <p class="card-text">Robe légère, style années 70.</p>
+            <p class="prix">60 DT</p>
+            <a href="femme.html" class="btn btn-dark">Voir la collection</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/nouveau2.jpg" class="card-img-top" alt="Veste en jean">
+          <div class="card-body">
+            <h3 class="card-title">Veste en jean</h3>
+            <p class="card-text">Veste en jean, style années 90.</p>
+            <p class="prix">80 DT</p>
+            <a href="homme.html" class="btn btn-dark">Voir la collection</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/nouveau3.jpg" class="card-img-top" alt="Sac en cuir">
+          <div class="card-body">
+            <h3 class="card-title">Sac en cuir</h3>
+            <p class="card-text">Petit sac marron, style années 80.</p>
+            <p class="prix">45 DT</p>
+            <a href="accessoires.html" class="btn btn-dark">Voir la collection</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied">
+    <p>Online Vintage Clothes Shop - Projet HTML et CSS</p>
+  </footer>
+
+  <!-- Scripts de Bootstrap : nécessaires pour le Carrousel et le Modal -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

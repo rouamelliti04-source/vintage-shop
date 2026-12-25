@@ -1,0 +1,41 @@
+/* membre1.css : styles des pages Accueil, Femme et À propos */
+
+/* Jumbotron de l'accueil */
+.accueil {
+  background-color: #e9c98f;   /* doré */
+  text-align: center;
+}
+
+/* Images du carrousel */
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;           /* coupe la photo sans la déformer */
+}
+
+/* Titre "Nos nouveautés" */
+.titre-section {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+/* Les produits (cards) */
+.produit {
+  background-color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.produit img {
+  height: 300px;
+  object-fit: cover;           /* coupe la photo sans la déformer */
+}
+
+.produit h3 {
+  font-size: 22px;
+}
+
+.prix {
+  color: #8c3b2a;              /* rouge brique */
+  font-weight: bold;
+}
