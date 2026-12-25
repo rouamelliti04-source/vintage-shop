@@ -1,0 +1,66 @@
+/* style.css : styles communs aux 6 pages */
+
+/* Page entière */
+body {
+  background-color: #fbf5e9;   /* crème */
+  color: #3e2c23;              /* marron foncé */
+  font-family: Georgia, serif;
+}
+
+h1 {
+  color: #8c3b2a;              /* rouge brique */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* En-tête */
+.entete {
+  background-color: #3e2c23;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  color: #fbf5e9;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Menu */
+.menu {
+  list-style: none;            /* enlève les points de la liste */
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  display: inline-block;       /* met les liens sur la même ligne */
+  margin: 5px 12px;
+}
+
+.menu a {
+  color: #e9c98f;              /* doré */
+}
+
+.menu a:hover {
+  color: white;                /* couleur quand la souris passe dessus */
+}
+
+/* Contenu */
+main {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  min-height: 400px;
+}
+
+/* Pied de page */
+.pied {
+  background-color: #3e2c23;
+  color: #fbf5e9;
+  text-align: center;
+  padding: 20px;
+}
+
+.pied p {
+  margin: 0;
+}
