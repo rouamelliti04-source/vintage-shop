@@ -1,0 +1,33 @@
+/* soulaima.css : styles des pages Homme, Accessoires et Contact */
+
+/* Phrase sous le titre */
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Les produits (cards) */
+.produit {
+  background-color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.produit img {
+  height: 300px;
+  object-fit: cover;           /* coupe la photo sans la déformer */
+}
+
+.produit h3 {
+  font-size: 22px;
+}
+
+.prix {
+  color: #8c3b2a;              /* rouge brique */
+  font-weight: bold;
+}
+
+/* Fenêtre des détails (modal) */
+.modal-content {
+  background-color: #fbf5e9;   /* crème */
+}

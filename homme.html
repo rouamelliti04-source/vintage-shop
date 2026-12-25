@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homme - Online Vintage Clothes Shop</title>
+
+  <!-- 1. Bootstrap 4, puis 2. notre CSS commun, puis 3. le CSS de mes pages -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/soulaima.css">
+</head>
+<body>
+
+  <!-- En-tête : nom de la boutique + menu -->
+  <header class="entete">
+    <p class="logo">Online Vintage Clothes Shop</p>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="femme.html">Femme</a></li>
+        <li><a href="homme.html">Homme</a></li>
+        <li><a href="accessoires.html">Accessoires</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page Homme -->
+  <main class="container">
+    <h1>Collection homme</h1>
+    <p class="intro">Des pièces vintage choisies pour leur qualité.</p>
+
+    <!-- Cards : 3 produits -->
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/homme1.jpg" class="card-img-top" alt="Veste en cuir">
+          <div class="card-body">
+            <h3 class="card-title">Veste en cuir</h3>
+            <p class="card-text">Veste marron, style années 80.</p>
+            <p class="prix">120 DT</p>
+            <button type="button" class="btn btn-dark" data-toggle="modal" data-target="#modal1">Voir les détails</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/homme2.jpg" class="card-img-top" alt="Chemise à carreaux">
+          <div class="card-body">
+            <h3 class="card-title">Chemise à carreaux</h3>
+            <p class="card-text">Chemise en coton, style années 90.</p>
+            <p class="prix">40 DT</p>
+            <button type="button" class="btn btn-dark" data-toggle="modal" data-target="#modal2">Voir les détails</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card produit">
+          <img src="images/homme3.jpg" class="card-img-top" alt="Pantalon en velours">
+          <div class="card-body">
+            <h3 class="card-title">Pantalon en velours</h3>
+            <p class="card-text">Pantalon beige, style années 70.</p>
+            <p class="prix">55 DT</p>
+            <button type="button" class="btn btn-dark" data-toggle="modal" data-target="#modal3">Voir les détails</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal du produit 1 : Veste en cuir -->
+    <div class="modal fade" id="modal1" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">Veste en cuir</h3>
+          </div>
+          <div class="modal-body">
+            <p>Tailles disponibles : M et L</p>
+            <p>État : très bon état</p>
+            <p class="prix">Prix : 120 DT</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-dark" data-dismiss="modal">Fermer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal du produit 2 : Chemise à carreaux -->
+    <div class="modal fade" id="modal2" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">Chemise à carreaux</h3>
+          </div>
+          <div class="modal-body">
+            <p>Tailles disponibles : S, M et L</p>
+            <p>État : bon état</p>
+            <p class="prix">Prix : 40 DT</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-dark" data-dismiss="modal">Fermer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal du produit 3 : Pantalon en velours -->
+    <div class="modal fade" id="modal3" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">Pantalon en velours</h3>
+          </div>
+          <div class="modal-body">
+            <p>Tailles disponibles : 40 et 42</p>
+            <p>État : très bon état</p>
+            <p class="prix">Prix : 55 DT</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-dark" data-dismiss="modal">Fermer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied">
+    <p>Online Vintage Clothes Shop - Projet HTML et CSS</p>
+  </footer>
+
+  <!-- Scripts de Bootstrap : nécessaires pour le Carrousel et le Modal -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
