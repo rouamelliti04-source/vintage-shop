@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Online Vintage Clothes Shop</title>
+
+  <!-- 1. Bootstrap 4, puis 2. notre CSS commun, puis 3. le CSS de mes pages -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/soulaima.css">
+</head>
+<body>
+
+  <!-- En-tête : nom de la boutique + menu -->
+  <header class="entete">
+    <p class="logo">Online Vintage Clothes Shop</p>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="femme.html">Femme</a></li>
+        <li><a href="homme.html">Homme</a></li>
+        <li><a href="accessoires.html">Accessoires</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenu de la page Contact -->
+  <main class="container">
+    <h1>Contactez-nous</h1>
+    <p class="intro">Une question sur un article ? Écrivez-nous.</p>
+
+    <!-- Alert : information sur le formulaire -->
+    <div class="alert alert-info" role="alert">
+      Site de démonstration : le formulaire n'envoie pas de vrai message.
+    </div>
+
+    <div class="row">
+
+      <!-- Formulaire en HTML simple -->
+      <div class="col-md-8">
+        <form class="formulaire">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" required>
+
+          <label for="sujet">Sujet</label>
+          <select id="sujet">
+            <option>Question sur un article</option>
+            <option>Question sur une taille</option>
+            <option>Autre</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-dark">Envoyer</button>
+          <button type="reset" class="btn btn-outline-dark">Effacer</button>
+        </form>
+      </div>
+
+      <!-- Informations de la boutique -->
+      <div class="col-md-4">
+        <h2>Infos</h2>
+        <p>Adresse : Ariana, Tunisie</p>
+        <h3>Horaires</h3>
+        <ul>
+          <li>Lundi à vendredi : 9h - 18h</li>
+          <li>Samedi : 10h - 16h</li>
+          <li>Dimanche : fermé</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="pied">
+    <p>Online Vintage Clothes Shop - Projet HTML et CSS</p>
+  </footer>
+
+  <!-- Scripts de Bootstrap : nécessaires pour le Carrousel et le Modal -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

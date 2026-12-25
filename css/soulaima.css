@@ -32,8 +32,30 @@
   background-color: #fbf5e9;   /* crème */
 }
 
-/* Message de la page Accessoires (alert) */
+/* Messages (alert) des pages Accessoires et Contact */
 .alert {
   text-align: center;
   margin-bottom: 30px;
+}
+
+/* Formulaire de la page Contact */
+.formulaire {
+  background-color: white;
+  padding: 25px;
+  border-radius: 5px;          /* coins arrondis */
+  margin-bottom: 30px;
+}
+
+.formulaire label {
+  font-weight: bold;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+  display: block;              /* un champ par ligne */
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #3e2c23;   /* marron foncé */
 }
