@@ -31,3 +31,9 @@
 .modal-content {
   background-color: #fbf5e9;   /* crème */
 }
+
+/* Message de la page Accessoires (alert) */
+.alert {
+  text-align: center;
+  margin-bottom: 30px;
+}
